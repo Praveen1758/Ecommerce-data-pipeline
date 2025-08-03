@@ -1,0 +1,4 @@
+﻿order_id,product_id,user_id,quantity,order_date
+1,101,U001,2,01-07-2025
+2,103,U002,1,01-07-2025
+3,102,U003,3,02-07-2025
